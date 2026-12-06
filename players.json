@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05T14:27:27.520Z",
+  "updated": "2026-12-06T14:25:01.699Z",
   "source": "arenyze.com (r6 v2)",
   "keyExpires": null,
   "keyStatus": "ok",
   "quota": {
     "plan": "free",
     "limit": 3000,
-    "used": 193,
-    "checked": "2026-12-05T14:27:27.519Z",
+    "used": 229,
+    "checked": "2026-12-06T14:25:01.699Z",
     "via": "me/usage"
   },
   "syncError": null,
@@ -5510,7 +5510,88 @@
           "maxRankPoints": null
         }
       ],
-      "mmrHistory": [],
+      "mmrHistory": [
+        {
+          "ts": "2026-08-21T02:19:43.344Z",
+          "value": 2525,
+          "rank": "Gold 5"
+        },
+        {
+          "ts": "2026-08-21T01:32:41.391Z",
+          "value": 2491,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-08-21T01:05:19.004Z",
+          "value": 2455,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-26T03:00:53.498Z",
+          "value": 2420,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-26T02:29:58.688Z",
+          "value": 2447,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-26T01:50:58.016Z",
+          "value": 2474,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-26T01:19:28.703Z",
+          "value": 2500,
+          "rank": "Gold 5"
+        },
+        {
+          "ts": "2026-07-23T02:54:31.720Z",
+          "value": 2509,
+          "rank": "Gold 5"
+        },
+        {
+          "ts": "2026-07-23T02:11:25.050Z",
+          "value": 2473,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-23T01:44:00.589Z",
+          "value": 2438,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-23T01:14:23.899Z",
+          "value": 2400,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-15T02:38:10.186Z",
+          "value": 2402,
+          "rank": "Silver 1"
+        },
+        {
+          "ts": "2026-07-15T01:53:07.558Z",
+          "value": 2366,
+          "rank": "Silver 2"
+        },
+        {
+          "ts": "2026-07-15T01:21:55.015Z",
+          "value": 2329,
+          "rank": "Silver 2"
+        },
+        {
+          "ts": "2026-07-15T00:55:05.549Z",
+          "value": 2356,
+          "rank": "Silver 2"
+        },
+        {
+          "ts": "2026-07-03T19:13:29.165Z",
+          "value": 2300,
+          "rank": "Silver 2"
+        }
+      ],
       "rank": {
         "name": null,
         "color": null,
@@ -5566,19 +5647,6 @@
             "d": 34
           },
           {
-            "op": "Hibana",
-            "side": "Attacker",
-            "rp": 48,
-            "wp": 37.5,
-            "kd": 1.42,
-            "hs": 42.59,
-            "hsc": 23,
-            "w": 18,
-            "l": 30,
-            "k": 54,
-            "d": 38
-          },
-          {
             "op": "Smoke",
             "side": "Defender",
             "rp": 48,
@@ -5590,6 +5658,19 @@
             "l": 22,
             "k": 44,
             "d": 32
+          },
+          {
+            "op": "Hibana",
+            "side": "Attacker",
+            "rp": 48,
+            "wp": 37.5,
+            "kd": 1.42,
+            "hs": 42.59,
+            "hsc": 23,
+            "w": 18,
+            "l": 30,
+            "k": 54,
+            "d": 38
           },
           {
             "op": "Sledge",
@@ -5696,19 +5777,6 @@
             "d": 15
           },
           {
-            "op": "Maverick",
-            "side": "Attacker",
-            "rp": 25,
-            "wp": 48,
-            "kd": 1.18,
-            "hs": 40,
-            "hsc": 8,
-            "w": 12,
-            "l": 13,
-            "k": 20,
-            "d": 17
-          },
-          {
             "op": "Nomad",
             "side": "Attacker",
             "rp": 25,
@@ -5720,6 +5788,19 @@
             "l": 14,
             "k": 25,
             "d": 20
+          },
+          {
+            "op": "Maverick",
+            "side": "Attacker",
+            "rp": 25,
+            "wp": 48,
+            "kd": 1.18,
+            "hs": 40,
+            "hsc": 8,
+            "w": 12,
+            "l": 13,
+            "k": 20,
+            "d": 17
           },
           {
             "op": "Jäger",
@@ -5761,19 +5842,6 @@
             "d": 14
           },
           {
-            "op": "Valkyrie",
-            "side": "Defender",
-            "rp": 15,
-            "wp": 53.33,
-            "kd": 2.11,
-            "hs": 57.89,
-            "hsc": 11,
-            "w": 8,
-            "l": 7,
-            "k": 19,
-            "d": 9
-          },
-          {
             "op": "IQ",
             "side": "Attacker",
             "rp": 15,
@@ -5785,6 +5853,19 @@
             "l": 7,
             "k": 12,
             "d": 11
+          },
+          {
+            "op": "Valkyrie",
+            "side": "Defender",
+            "rp": 15,
+            "wp": 53.33,
+            "kd": 2.11,
+            "hs": 57.89,
+            "hsc": 11,
+            "w": 8,
+            "l": 7,
+            "k": 19,
+            "d": 9
           },
           {
             "op": "Ace",
@@ -5826,19 +5907,6 @@
             "d": 8
           },
           {
-            "op": "Aruni",
-            "side": "Defender",
-            "rp": 12,
-            "wp": 58.33,
-            "kd": 2.57,
-            "hs": 50,
-            "hsc": 9,
-            "w": 7,
-            "l": 5,
-            "k": 18,
-            "d": 7
-          },
-          {
             "op": "Kapkan",
             "side": "Defender",
             "rp": 12,
@@ -5849,6 +5917,19 @@
             "w": 9,
             "l": 3,
             "k": 15,
+            "d": 7
+          },
+          {
+            "op": "Aruni",
+            "side": "Defender",
+            "rp": 12,
+            "wp": 58.33,
+            "kd": 2.57,
+            "hs": 50,
+            "hsc": 9,
+            "w": 7,
+            "l": 5,
+            "k": 18,
             "d": 7
           },
           {
@@ -5930,17 +6011,30 @@
             "d": 8
           },
           {
-            "op": "Goyo",
+            "op": "Rook",
             "side": "Defender",
             "rp": 8,
-            "wp": 62.5,
-            "kd": 3,
-            "hs": 50,
+            "wp": 87.5,
+            "kd": 2.33,
+            "hs": 100,
+            "hsc": 7,
+            "w": 7,
+            "l": 1,
+            "k": 7,
+            "d": 3
+          },
+          {
+            "op": "Oryx",
+            "side": "Defender",
+            "rp": 8,
+            "wp": 50,
+            "kd": 1.83,
+            "hs": 54.55,
             "hsc": 6,
-            "w": 5,
-            "l": 3,
-            "k": 12,
-            "d": 4
+            "w": 4,
+            "l": 4,
+            "k": 11,
+            "d": 6
           },
           {
             "op": "Solis",
@@ -5956,19 +6050,6 @@
             "d": 7
           },
           {
-            "op": "Rook",
-            "side": "Defender",
-            "rp": 8,
-            "wp": 87.5,
-            "kd": 2.33,
-            "hs": 100,
-            "hsc": 7,
-            "w": 7,
-            "l": 1,
-            "k": 7,
-            "d": 3
-          },
-          {
             "op": "Blackbeard",
             "side": "Attacker",
             "rp": 8,
@@ -5982,16 +6063,29 @@
             "d": 4
           },
           {
-            "op": "Oryx",
+            "op": "Goyo",
             "side": "Defender",
             "rp": 8,
-            "wp": 50,
-            "kd": 1.83,
-            "hs": 54.55,
+            "wp": 62.5,
+            "kd": 3,
+            "hs": 50,
             "hsc": 6,
-            "w": 4,
-            "l": 4,
-            "k": 11,
+            "w": 5,
+            "l": 3,
+            "k": 12,
+            "d": 4
+          },
+          {
+            "op": "Lesion",
+            "side": "Defender",
+            "rp": 8,
+            "wp": 62.5,
+            "kd": 1.17,
+            "hs": 85.71,
+            "hsc": 6,
+            "w": 5,
+            "l": 3,
+            "k": 7,
             "d": 6
           },
           {
@@ -6008,17 +6102,17 @@
             "d": 3
           },
           {
-            "op": "Lesion",
+            "op": "Mira",
             "side": "Defender",
-            "rp": 8,
-            "wp": 62.5,
-            "kd": 1.17,
-            "hs": 85.71,
-            "hsc": 6,
+            "rp": 7,
+            "wp": 71.43,
+            "kd": 2,
+            "hs": 80,
+            "hsc": 8,
             "w": 5,
-            "l": 3,
-            "k": 7,
-            "d": 6
+            "l": 2,
+            "k": 10,
+            "d": 5
           },
           {
             "op": "Nøkk",
@@ -6034,29 +6128,16 @@
             "d": 4
           },
           {
-            "op": "Mira",
-            "side": "Defender",
-            "rp": 7,
-            "wp": 71.43,
-            "kd": 2,
-            "hs": 80,
-            "hsc": 8,
-            "w": 5,
-            "l": 2,
-            "k": 10,
-            "d": 5
-          },
-          {
-            "op": "Kali",
+            "op": "Thatcher",
             "side": "Attacker",
             "rp": 6,
-            "wp": 50,
-            "kd": 4.25,
-            "hs": 35.29,
+            "wp": 33.33,
+            "kd": 2.25,
+            "hs": 66.67,
             "hsc": 6,
-            "w": 3,
-            "l": 3,
-            "k": 17,
+            "w": 2,
+            "l": 4,
+            "k": 9,
             "d": 4
           },
           {
@@ -6073,19 +6154,6 @@
             "d": 3
           },
           {
-            "op": "Thatcher",
-            "side": "Attacker",
-            "rp": 6,
-            "wp": 33.33,
-            "kd": 2.25,
-            "hs": 66.67,
-            "hsc": 6,
-            "w": 2,
-            "l": 4,
-            "k": 9,
-            "d": 4
-          },
-          {
             "op": "Frost",
             "side": "Defender",
             "rp": 6,
@@ -6097,6 +6165,32 @@
             "l": 2,
             "k": 12,
             "d": 2
+          },
+          {
+            "op": "Kali",
+            "side": "Attacker",
+            "rp": 6,
+            "wp": 50,
+            "kd": 4.25,
+            "hs": 35.29,
+            "hsc": 6,
+            "w": 3,
+            "l": 3,
+            "k": 17,
+            "d": 4
+          },
+          {
+            "op": "Castle",
+            "side": "Defender",
+            "rp": 5,
+            "wp": 60,
+            "kd": 3.67,
+            "hs": 45.45,
+            "hsc": 5,
+            "w": 3,
+            "l": 2,
+            "k": 11,
+            "d": 3
           },
           {
             "op": "Warden",
@@ -6125,19 +6219,6 @@
             "d": 3
           },
           {
-            "op": "Castle",
-            "side": "Defender",
-            "rp": 5,
-            "wp": 60,
-            "kd": 3.67,
-            "hs": 45.45,
-            "hsc": 5,
-            "w": 3,
-            "l": 2,
-            "k": 11,
-            "d": 3
-          },
-          {
             "op": "Zero",
             "side": "Attacker",
             "rp": 5,
@@ -6151,16 +6232,29 @@
             "d": 4
           },
           {
-            "op": "Striker",
+            "op": "Doc",
+            "side": "Defender",
+            "rp": 4,
+            "wp": 50,
+            "kd": 1.75,
+            "hs": 57.14,
+            "hsc": 4,
+            "w": 2,
+            "l": 2,
+            "k": 7,
+            "d": 4
+          },
+          {
+            "op": "Iana",
             "side": "Attacker",
             "rp": 4,
             "wp": 50,
-            "kd": 1,
-            "hs": 100,
+            "kd": 2,
+            "hs": 50,
             "hsc": 3,
             "w": 2,
             "l": 2,
-            "k": 3,
+            "k": 6,
             "d": 3
           },
           {
@@ -6190,68 +6284,16 @@
             "d": 2
           },
           {
-            "op": "Iana",
+            "op": "Striker",
             "side": "Attacker",
             "rp": 4,
             "wp": 50,
-            "kd": 2,
-            "hs": 50,
+            "kd": 1,
+            "hs": 100,
             "hsc": 3,
             "w": 2,
             "l": 2,
-            "k": 6,
-            "d": 3
-          },
-          {
-            "op": "Doc",
-            "side": "Defender",
-            "rp": 4,
-            "wp": 50,
-            "kd": 1.75,
-            "hs": 57.14,
-            "hsc": 4,
-            "w": 2,
-            "l": 2,
-            "k": 7,
-            "d": 4
-          },
-          {
-            "op": "Ram",
-            "side": "Attacker",
-            "rp": 3,
-            "wp": 33.33,
-            "kd": 0.33,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 2,
-            "k": 1,
-            "d": 3
-          },
-          {
-            "op": "Amaru",
-            "side": "Attacker",
-            "rp": 3,
-            "wp": 100,
-            "kd": 5,
-            "hs": 60,
-            "hsc": 3,
-            "w": 3,
-            "l": 0,
-            "k": 5,
-            "d": 1
-          },
-          {
-            "op": "Blitz",
-            "side": "Attacker",
-            "rp": 3,
-            "wp": 0,
-            "kd": 0.67,
-            "hs": 50,
-            "hsc": 1,
-            "w": 0,
-            "l": 3,
-            "k": 2,
+            "k": 3,
             "d": 3
           },
           {
@@ -6266,6 +6308,19 @@
             "l": 0,
             "k": 4,
             "d": 1
+          },
+          {
+            "op": "Jackal",
+            "side": "Attacker",
+            "rp": 3,
+            "wp": 33.33,
+            "kd": 1.5,
+            "hs": 100,
+            "hsc": 3,
+            "w": 1,
+            "l": 2,
+            "k": 3,
+            "d": 2
           },
           {
             "op": "Maestro",
@@ -6294,43 +6349,43 @@
             "d": 2
           },
           {
-            "op": "Jackal",
+            "op": "Ram",
             "side": "Attacker",
             "rp": 3,
             "wp": 33.33,
-            "kd": 1.5,
-            "hs": 100,
-            "hsc": 3,
-            "w": 1,
-            "l": 2,
-            "k": 3,
-            "d": 2
-          },
-          {
-            "op": "Brava",
-            "side": "Attacker",
-            "rp": 2,
-            "wp": 100,
-            "kd": 3,
-            "hs": 33.33,
-            "hsc": 1,
-            "w": 2,
-            "l": 0,
-            "k": 3,
-            "d": 1
-          },
-          {
-            "op": "Fenrir",
-            "side": "Defender",
-            "rp": 2,
-            "wp": 0,
-            "kd": 1,
+            "kd": 0.33,
             "hs": 0,
             "hsc": 0,
-            "w": 0,
+            "w": 1,
             "l": 2,
+            "k": 1,
+            "d": 3
+          },
+          {
+            "op": "Blitz",
+            "side": "Attacker",
+            "rp": 3,
+            "wp": 0,
+            "kd": 0.67,
+            "hs": 50,
+            "hsc": 1,
+            "w": 0,
+            "l": 3,
             "k": 2,
-            "d": 2
+            "d": 3
+          },
+          {
+            "op": "Amaru",
+            "side": "Attacker",
+            "rp": 3,
+            "wp": 100,
+            "kd": 5,
+            "hs": 60,
+            "hsc": 3,
+            "w": 3,
+            "l": 0,
+            "k": 5,
+            "d": 1
           },
           {
             "op": "Fuze",
@@ -6359,6 +6414,45 @@
             "d": 1
           },
           {
+            "op": "Fenrir",
+            "side": "Defender",
+            "rp": 2,
+            "wp": 0,
+            "kd": 1,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 2,
+            "k": 2,
+            "d": 2
+          },
+          {
+            "op": "Brava",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 100,
+            "kd": 3,
+            "hs": 33.33,
+            "hsc": 1,
+            "w": 2,
+            "l": 0,
+            "k": 3,
+            "d": 1
+          },
+          {
+            "op": "Thorn",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 1,
+            "hs": 100,
+            "hsc": 1,
+            "w": 1,
+            "l": 0,
+            "k": 1,
+            "d": 0
+          },
+          {
             "op": "Montagne",
             "side": "Attacker",
             "rp": 1,
@@ -6385,17 +6479,17 @@
             "d": 1
           },
           {
-            "op": "Thorn",
-            "side": "Defender",
+            "op": "Finka",
+            "side": "Attacker",
             "rp": 1,
-            "wp": 100,
-            "kd": 1,
-            "hs": 100,
-            "hsc": 1,
-            "w": 1,
-            "l": 0,
-            "k": 1,
-            "d": 0
+            "wp": 0,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
           },
           {
             "op": "Gridlock",
@@ -6408,19 +6502,6 @@
             "w": 0,
             "l": 1,
             "k": 2,
-            "d": 1
-          },
-          {
-            "op": "Finka",
-            "side": "Attacker",
-            "rp": 1,
-            "wp": 0,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 0,
-            "l": 1,
-            "k": 0,
             "d": 1
           }
         ],
@@ -9303,7 +9384,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-05T14:23:49.489Z"
+      "fetchedAt": "2026-12-06T14:24:14.357Z"
     },
     {
       "key": "snell",
@@ -9765,11 +9846,111 @@
           "maxRankPoints": null
         }
       ],
-      "mmrHistory": [],
+      "mmrHistory": [
+        {
+          "ts": "2026-12-04T00:32:05.238Z",
+          "value": 0,
+          "rank": "Unranked"
+        },
+        {
+          "ts": "2026-12-04T00:09:38.291Z",
+          "value": 0,
+          "rank": "Unranked"
+        },
+        {
+          "ts": "2026-11-18T07:15:31.000Z",
+          "value": 3320,
+          "rank": "Platinum 2"
+        },
+        {
+          "ts": "2026-11-18T06:48:19.835Z",
+          "value": 3289,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-18T06:22:11.959Z",
+          "value": 3260,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-16T21:58:22.671Z",
+          "value": 3231,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-16T21:17:41.821Z",
+          "value": 3261,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-16T20:38:07.485Z",
+          "value": 3230,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-16T04:00:35.995Z",
+          "value": 3259,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-16T03:33:45.639Z",
+          "value": 3291,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-16T03:08:08.849Z",
+          "value": 3261,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T22:52:07.243Z",
+          "value": 3293,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T22:10:08.765Z",
+          "value": 3264,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T21:47:30.441Z",
+          "value": 3233,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T21:18:04.832Z",
+          "value": 3202,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T20:37:22.529Z",
+          "value": 3231,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T20:13:41.514Z",
+          "value": 3262,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T19:44:07.172Z",
+          "value": 3231,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T06:47:37.387Z",
+          "value": 3201,
+          "rank": "Platinum 3"
+        },
+        {
+          "ts": "2026-11-15T06:17:03.588Z",
+          "value": 3233,
+          "rank": "Platinum 3"
+        }
+      ],
       "rank": {
-        "name": null,
-        "color": null,
-        "img": null,
+        "name": "Unranked",
+        "img": "https://r6.arenyze.com/assets/img/r6_ranks_img/unranked.webp",
         "points": 0,
         "season": 44
       },
@@ -10131,19 +10312,6 @@
             "d": 23
           },
           {
-            "op": "Castle",
-            "side": "Defender",
-            "rp": 31,
-            "wp": 64.52,
-            "kd": 1.3,
-            "hs": 30.77,
-            "hsc": 8,
-            "w": 20,
-            "l": 11,
-            "k": 26,
-            "d": 20
-          },
-          {
             "op": "Tachanka",
             "side": "Defender",
             "rp": 31,
@@ -10155,6 +10323,19 @@
             "l": 21,
             "k": 19,
             "d": 23
+          },
+          {
+            "op": "Castle",
+            "side": "Defender",
+            "rp": 31,
+            "wp": 64.52,
+            "kd": 1.3,
+            "hs": 30.77,
+            "hsc": 8,
+            "w": 20,
+            "l": 11,
+            "k": 26,
+            "d": 20
           },
           {
             "op": "Kapkan",
@@ -10170,19 +10351,6 @@
             "d": 17
           },
           {
-            "op": "Zero",
-            "side": "Attacker",
-            "rp": 27,
-            "wp": 37.04,
-            "kd": 0.82,
-            "hs": 55.56,
-            "hsc": 10,
-            "w": 10,
-            "l": 17,
-            "k": 18,
-            "d": 22
-          },
-          {
             "op": "Warden",
             "side": "Defender",
             "rp": 27,
@@ -10193,6 +10361,19 @@
             "w": 14,
             "l": 13,
             "k": 22,
+            "d": 22
+          },
+          {
+            "op": "Zero",
+            "side": "Attacker",
+            "rp": 27,
+            "wp": 37.04,
+            "kd": 0.82,
+            "hs": 55.56,
+            "hsc": 10,
+            "w": 10,
+            "l": 17,
+            "k": 18,
             "d": 22
           },
           {
@@ -10209,19 +10390,6 @@
             "d": 22
           },
           {
-            "op": "Aruni",
-            "side": "Defender",
-            "rp": 23,
-            "wp": 78.26,
-            "kd": 1.71,
-            "hs": 45.83,
-            "hsc": 11,
-            "w": 18,
-            "l": 5,
-            "k": 24,
-            "d": 14
-          },
-          {
             "op": "Finka",
             "side": "Attacker",
             "rp": 23,
@@ -10233,6 +10401,19 @@
             "l": 11,
             "k": 14,
             "d": 15
+          },
+          {
+            "op": "Aruni",
+            "side": "Defender",
+            "rp": 23,
+            "wp": 78.26,
+            "kd": 1.71,
+            "hs": 45.83,
+            "hsc": 11,
+            "w": 18,
+            "l": 5,
+            "k": 24,
+            "d": 14
           },
           {
             "op": "Rauora",
@@ -10248,19 +10429,6 @@
             "d": 18
           },
           {
-            "op": "Clash",
-            "side": "Defender",
-            "rp": 21,
-            "wp": 61.9,
-            "kd": 1.4,
-            "hs": 42.86,
-            "hsc": 6,
-            "w": 13,
-            "l": 8,
-            "k": 14,
-            "d": 10
-          },
-          {
             "op": "Azami ",
             "side": "Defender",
             "rp": 21,
@@ -10272,6 +10440,19 @@
             "l": 8,
             "k": 30,
             "d": 11
+          },
+          {
+            "op": "Clash",
+            "side": "Defender",
+            "rp": 21,
+            "wp": 61.9,
+            "kd": 1.4,
+            "hs": 42.86,
+            "hsc": 6,
+            "w": 13,
+            "l": 8,
+            "k": 14,
+            "d": 10
           },
           {
             "op": "Mira",
@@ -10469,19 +10650,6 @@
             "d": 7
           },
           {
-            "op": "Solis",
-            "side": "Defender",
-            "rp": 8,
-            "wp": 25,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 2,
-            "l": 6,
-            "k": 0,
-            "d": 8
-          },
-          {
             "op": "Twitch",
             "side": "Attacker",
             "rp": 8,
@@ -10495,17 +10663,17 @@
             "d": 5
           },
           {
-            "op": "Brava",
-            "side": "Attacker",
-            "rp": 6,
-            "wp": 66.67,
-            "kd": 1.33,
-            "hs": 50,
-            "hsc": 2,
-            "w": 4,
-            "l": 2,
-            "k": 4,
-            "d": 3
+            "op": "Solis",
+            "side": "Defender",
+            "rp": 8,
+            "wp": 25,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 2,
+            "l": 6,
+            "k": 0,
+            "d": 8
           },
           {
             "op": "Vigil",
@@ -10521,6 +10689,19 @@
             "d": 4
           },
           {
+            "op": "Brava",
+            "side": "Attacker",
+            "rp": 6,
+            "wp": 66.67,
+            "kd": 1.33,
+            "hs": 50,
+            "hsc": 2,
+            "w": 4,
+            "l": 2,
+            "k": 4,
+            "d": 3
+          },
+          {
             "op": "IQ",
             "side": "Attacker",
             "rp": 5,
@@ -10531,6 +10712,19 @@
             "w": 2,
             "l": 3,
             "k": 3,
+            "d": 4
+          },
+          {
+            "op": "Pulse",
+            "side": "Defender",
+            "rp": 5,
+            "wp": 60,
+            "kd": 1,
+            "hs": 75,
+            "hsc": 3,
+            "w": 3,
+            "l": 2,
+            "k": 4,
             "d": 4
           },
           {
@@ -10547,28 +10741,15 @@
             "d": 3
           },
           {
-            "op": "Pulse",
-            "side": "Defender",
-            "rp": 5,
-            "wp": 60,
-            "kd": 1,
-            "hs": 75,
-            "hsc": 3,
-            "w": 3,
-            "l": 2,
-            "k": 4,
-            "d": 4
-          },
-          {
-            "op": "Flores",
+            "op": "Glaz",
             "side": "Attacker",
             "rp": 4,
-            "wp": 50,
+            "wp": 75,
             "kd": 0.33,
-            "hs": 0,
-            "hsc": 0,
-            "w": 2,
-            "l": 2,
+            "hs": 100,
+            "hsc": 1,
+            "w": 3,
+            "l": 1,
             "k": 1,
             "d": 3
           },
@@ -10586,30 +10767,17 @@
             "d": 4
           },
           {
-            "op": "Glaz",
+            "op": "Flores",
             "side": "Attacker",
             "rp": 4,
-            "wp": 75,
+            "wp": 50,
             "kd": 0.33,
-            "hs": 100,
-            "hsc": 1,
-            "w": 3,
-            "l": 1,
-            "k": 1,
-            "d": 3
-          },
-          {
-            "op": "Skopós",
-            "side": "Defender",
-            "rp": 3,
-            "wp": 100,
-            "kd": 0.5,
             "hs": 0,
             "hsc": 0,
-            "w": 3,
-            "l": 0,
+            "w": 2,
+            "l": 2,
             "k": 1,
-            "d": 2
+            "d": 3
           },
           {
             "op": "Caveira",
@@ -10638,6 +10806,19 @@
             "d": 3
           },
           {
+            "op": "Skopós",
+            "side": "Defender",
+            "rp": 3,
+            "wp": 100,
+            "kd": 0.5,
+            "hs": 0,
+            "hsc": 0,
+            "w": 3,
+            "l": 0,
+            "k": 1,
+            "d": 2
+          },
+          {
             "op": "Ash",
             "side": "Attacker",
             "rp": 3,
@@ -10649,45 +10830,6 @@
             "l": 2,
             "k": 3,
             "d": 2
-          },
-          {
-            "op": "Mozzie",
-            "side": "Defender",
-            "rp": 2,
-            "wp": 50,
-            "kd": 1,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 1,
-            "k": 2,
-            "d": 2
-          },
-          {
-            "op": "Gridlock",
-            "side": "Attacker",
-            "rp": 2,
-            "wp": 50,
-            "kd": 3,
-            "hs": 33.33,
-            "hsc": 1,
-            "w": 1,
-            "l": 1,
-            "k": 3,
-            "d": 1
-          },
-          {
-            "op": "Jackal",
-            "side": "Attacker",
-            "rp": 2,
-            "wp": 50,
-            "kd": 3,
-            "hs": 100,
-            "hsc": 3,
-            "w": 1,
-            "l": 1,
-            "k": 3,
-            "d": 1
           },
           {
             "op": "Kali",
@@ -10703,16 +10845,16 @@
             "d": 1
           },
           {
-            "op": "Iana",
-            "side": "Attacker",
+            "op": "Mozzie",
+            "side": "Defender",
             "rp": 2,
             "wp": 50,
-            "kd": 1.5,
-            "hs": 66.67,
-            "hsc": 2,
+            "kd": 1,
+            "hs": 0,
+            "hsc": 0,
             "w": 1,
             "l": 1,
-            "k": 3,
+            "k": 2,
             "d": 2
           },
           {
@@ -10729,8 +10871,60 @@
             "d": 1
           },
           {
-            "op": "Noor",
+            "op": "Iana",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 1.5,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 1,
+            "l": 1,
+            "k": 3,
+            "d": 2
+          },
+          {
+            "op": "Jackal",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 3,
+            "hs": 100,
+            "hsc": 3,
+            "w": 1,
+            "l": 1,
+            "k": 3,
+            "d": 1
+          },
+          {
+            "op": "Gridlock",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 3,
+            "hs": 33.33,
+            "hsc": 1,
+            "w": 1,
+            "l": 1,
+            "k": 3,
+            "d": 1
+          },
+          {
+            "op": "Alibi",
             "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Deimos",
+            "side": "Attacker",
             "rp": 1,
             "wp": 0,
             "kd": 0,
@@ -10755,12 +10949,365 @@
             "d": 1
           },
           {
-            "op": "Alibi",
+            "op": "Noor",
             "side": "Defender",
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          }
+        ],
+        "ranked|44": [
+          {
+            "op": "Bandit",
+            "side": "defender",
+            "rp": 9,
+            "wp": 55.56,
+            "kd": 1,
+            "hs": 85.71,
+            "hsc": 6,
+            "w": 5,
+            "l": 4,
+            "k": 7,
+            "d": 7
+          },
+          {
+            "op": "Capitão",
+            "side": "attacker",
+            "rp": 6,
+            "wp": 66.67,
+            "kd": 0.6,
+            "hs": 33.33,
+            "hsc": 1,
+            "w": 4,
+            "l": 2,
+            "k": 3,
+            "d": 5
+          },
+          {
+            "op": "Thermite",
+            "side": "attacker",
+            "rp": 6,
+            "wp": 66.67,
+            "kd": 1.5,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 4,
+            "l": 2,
+            "k": 3,
+            "d": 2
+          },
+          {
+            "op": "Wamai",
+            "side": "defender",
+            "rp": 6,
+            "wp": 33.33,
+            "kd": 0.2,
+            "hs": 0,
+            "hsc": 0,
+            "w": 2,
+            "l": 4,
+            "k": 1,
+            "d": 5
+          },
+          {
+            "op": "Kaid",
+            "side": "defender",
+            "rp": 5,
+            "wp": 40,
+            "kd": 1.33,
+            "hs": 75,
+            "hsc": 3,
+            "w": 2,
+            "l": 3,
+            "k": 4,
+            "d": 3
+          },
+          {
+            "op": "Ace",
+            "side": "attacker",
+            "rp": 5,
+            "wp": 60,
+            "kd": 0.75,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 3,
+            "l": 2,
+            "k": 3,
+            "d": 4
+          },
+          {
+            "op": "Azami",
+            "side": "defender",
+            "rp": 4,
+            "wp": 25,
+            "kd": 0.75,
+            "hs": 100,
+            "hsc": 3,
+            "w": 1,
+            "l": 3,
+            "k": 3,
+            "d": 4
+          },
+          {
+            "op": "Melusi",
+            "side": "defender",
+            "rp": 2,
+            "wp": 0,
+            "kd": 0,
+            "hs": null,
+            "hsc": 0,
+            "w": 0,
+            "l": 2,
+            "k": 0,
+            "d": 2
+          },
+          {
+            "op": "Hibana",
+            "side": "attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 3,
+            "hs": 33.33,
+            "hsc": 1,
+            "w": 1,
+            "l": 1,
+            "k": 3,
+            "d": 1
+          },
+          {
+            "op": "Thorn",
+            "side": "defender",
+            "rp": 2,
+            "wp": 50,
+            "kd": 1,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 1,
+            "k": 2,
+            "d": 2
+          },
+          {
+            "op": "Zofia",
+            "side": "attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 3,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 1,
+            "l": 1,
+            "k": 3,
+            "d": 1
+          },
+          {
+            "op": "Tachanka",
+            "side": "defender",
+            "rp": 2,
+            "wp": 50,
+            "kd": 2,
+            "hs": 100,
+            "hsc": 2,
+            "w": 1,
+            "l": 1,
+            "k": 2,
+            "d": 1
+          },
+          {
+            "op": "noor",
+            "side": null,
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": null,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Blitz",
+            "side": "attacker",
+            "rp": 1,
+            "wp": 100,
+            "kd": 2,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 2,
+            "d": 1
+          },
+          {
+            "op": "Kapkan",
+            "side": "defender",
+            "rp": 1,
+            "wp": 0,
+            "kd": 1,
+            "hs": 100,
+            "hsc": 1,
+            "w": 0,
+            "l": 1,
+            "k": 1,
+            "d": 1
+          },
+          {
+            "op": "denari",
+            "side": null,
+            "rp": 1,
+            "wp": 100,
+            "kd": null,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 1,
+            "l": 0,
+            "k": 3,
+            "d": 0
+          },
+          {
+            "op": "rauora",
+            "side": null,
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": null,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "striker",
+            "side": null,
+            "rp": 1,
+            "wp": 100,
+            "kd": null,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 1,
+            "d": 0
+          },
+          {
+            "op": "Grim",
+            "side": "attacker",
+            "rp": 1,
+            "wp": 100,
+            "kd": 1,
+            "hs": 100,
+            "hsc": 1,
+            "w": 1,
+            "l": 0,
+            "k": 1,
+            "d": 1
+          },
+          {
+            "op": "Aruni",
+            "side": "defender",
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": null,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Clash",
+            "side": "defender",
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": null,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Maverick",
+            "side": "attacker",
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": null,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Ying",
+            "side": "attacker",
+            "rp": 1,
+            "wp": 0,
+            "kd": 1,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 1,
+            "d": 1
+          },
+          {
+            "op": "Blackbeard",
+            "side": "attacker",
+            "rp": 1,
+            "wp": 100,
+            "kd": null,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 1,
+            "d": 0
+          },
+          {
+            "op": "Jäger",
+            "side": "defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": null,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 1,
+            "d": 0
+          },
+          {
+            "op": "IQ",
+            "side": "attacker",
+            "rp": 1,
+            "wp": 100,
+            "kd": null,
+            "hs": 50,
+            "hsc": 1,
+            "w": 1,
+            "l": 0,
+            "k": 2,
+            "d": 0
+          },
+          {
+            "op": "Montagne",
+            "side": "attacker",
             "rp": 1,
             "wp": 100,
             "kd": 0,
-            "hs": 0,
+            "hs": null,
             "hsc": 0,
             "w": 1,
             "l": 0,
@@ -10768,12 +11315,38 @@
             "d": 1
           },
           {
-            "op": "Deimos",
-            "side": "Attacker",
+            "op": "Castle",
+            "side": "defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 3,
+            "hs": 33.33,
+            "hsc": 1,
+            "w": 1,
+            "l": 0,
+            "k": 3,
+            "d": 1
+          },
+          {
+            "op": "Sledge",
+            "side": "attacker",
+            "rp": 1,
+            "wp": 0,
+            "kd": 2,
+            "hs": 50,
+            "hsc": 1,
+            "w": 0,
+            "l": 1,
+            "k": 2,
+            "d": 1
+          },
+          {
+            "op": "Smoke",
+            "side": "defender",
             "rp": 1,
             "wp": 0,
             "kd": 0,
-            "hs": 0,
+            "hs": null,
             "hsc": 0,
             "w": 0,
             "l": 1,
@@ -14137,7 +14710,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-05T14:26:10.709Z"
+      "fetchedAt": "2026-12-06T14:24:17.646Z"
     },
     {
       "key": "dennis",
@@ -14149,25 +14722,14 @@
       "segments": [
         {
           "type": "season",
-          "season": 40,
+          "season": 32,
           "gamemode": "pvp_ranked",
-          "won": 3,
-          "lost": 2,
-          "kills": 14,
-          "deaths": 26,
-          "rankPoints": null,
-          "maxRankPoints": 1060
-        },
-        {
-          "type": "season",
-          "season": 39,
-          "gamemode": "pvp_ranked",
-          "won": 0,
-          "lost": 1,
-          "kills": 2,
-          "deaths": 4,
-          "rankPoints": null,
-          "maxRankPoints": 1000
+          "won": 11,
+          "lost": 15,
+          "kills": 132,
+          "deaths": 114,
+          "rankPoints": 1157,
+          "maxRankPoints": 1204
         },
         {
           "type": "season",
@@ -14182,189 +14744,35 @@
         },
         {
           "type": "season",
-          "season": 32,
+          "season": 39,
           "gamemode": "pvp_ranked",
-          "won": 11,
-          "lost": 15,
-          "kills": 132,
-          "deaths": 114,
-          "rankPoints": 1157,
-          "maxRankPoints": 1204
+          "won": 0,
+          "lost": 1,
+          "kills": 2,
+          "deaths": 4,
+          "rankPoints": 1000,
+          "maxRankPoints": 1000
         },
         {
           "type": "season",
-          "season": 30,
+          "season": 40,
           "gamemode": "pvp_ranked",
-          "won": 1,
-          "lost": 0,
-          "kills": 6,
-          "deaths": 3,
-          "rankPoints": 1052,
-          "maxRankPoints": 1052
-        },
-        {
-          "type": "season",
-          "season": 29,
-          "gamemode": "pvp_ranked",
-          "won": 1,
+          "won": 3,
           "lost": 2,
-          "kills": 7,
-          "deaths": 11,
-          "rankPoints": 1036,
-          "maxRankPoints": 1052
-        },
-        {
-          "type": "season",
-          "season": 28,
-          "gamemode": "pvp_ranked",
-          "won": 17,
-          "lost": 21,
-          "kills": 126,
-          "deaths": 168,
-          "rankPoints": 1500,
-          "maxRankPoints": 1538
-        },
-        {
-          "type": "season",
-          "season": 27,
-          "gamemode": "pvp_ranked",
-          "won": 7,
-          "lost": 12,
-          "kills": 74,
-          "deaths": 89,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 26,
-          "gamemode": "pvp_ranked",
-          "won": 1,
-          "lost": 5,
-          "kills": 16,
-          "deaths": 27,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 24,
-          "gamemode": "pvp_ranked",
-          "won": 39,
-          "lost": 35,
-          "kills": 320,
-          "deaths": 305,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 23,
-          "gamemode": "pvp_ranked",
-          "won": 4,
-          "lost": 8,
-          "kills": 55,
-          "deaths": 54,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 22,
-          "gamemode": "pvp_ranked",
-          "won": 12,
-          "lost": 15,
-          "kills": 112,
-          "deaths": 127,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 21,
-          "gamemode": "pvp_ranked",
-          "won": 15,
-          "lost": 25,
-          "kills": 165,
-          "deaths": 193,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 20,
-          "gamemode": "pvp_ranked",
-          "won": 58,
-          "lost": 63,
-          "kills": 586,
-          "deaths": 589,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 19,
-          "gamemode": "pvp_ranked",
-          "won": 61,
-          "lost": 72,
-          "kills": 545,
-          "deaths": 626,
-          "rankPoints": null,
-          "maxRankPoints": null
+          "kills": 14,
+          "deaths": 26,
+          "rankPoints": 1048,
+          "maxRankPoints": 1060
         },
         {
           "type": "overview",
           "season": null,
           "gamemode": null,
-          "won": 343,
-          "lost": 395,
-          "kills": 3184,
-          "deaths": 3423,
+          "won": null,
+          "lost": null,
+          "kills": null,
+          "deaths": null,
           "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "gamemode",
-          "season": null,
-          "gamemode": "pvp_ranked",
-          "won": 234,
-          "lost": 97,
-          "kills": 2212,
-          "deaths": 2377,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "gamemode",
-          "season": null,
-          "gamemode": "pvp_quickplay",
-          "won": 43,
-          "lost": 46,
-          "kills": 303,
-          "deaths": 333,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 43,
-          "gamemode": "pvp_casual",
-          "won": 1,
-          "lost": 1,
-          "kills": 12,
-          "deaths": 5,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 43,
-          "gamemode": "pvp_standard",
-          "won": 2,
-          "lost": 2,
-          "kills": 27,
-          "deaths": 21,
-          "rankPoints": 0,
           "maxRankPoints": null
         },
         {
@@ -14380,175 +14788,66 @@
         },
         {
           "type": "season",
-          "season": 35,
-          "gamemode": "pvp_casual",
-          "won": 7,
-          "lost": 11,
-          "kills": 52,
-          "deaths": 54,
-          "rankPoints": 0,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 35,
+          "season": 43,
           "gamemode": "pvp_standard",
-          "won": 1,
-          "lost": 0,
-          "kills": 2,
-          "deaths": 7,
-          "rankPoints": 0,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 32,
-          "gamemode": "pvp_casual",
-          "won": 0,
-          "lost": 1,
-          "kills": 3,
-          "deaths": 4,
-          "rankPoints": 0,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 28,
-          "gamemode": "pvp_casual",
-          "won": 1,
+          "won": 2,
           "lost": 2,
-          "kills": 10,
-          "deaths": 13,
-          "rankPoints": 0,
+          "kills": 27,
+          "deaths": 21,
+          "rankPoints": null,
           "maxRankPoints": null
         },
         {
           "type": "season",
-          "season": 25,
+          "season": 43,
           "gamemode": "pvp_casual",
-          "won": 3,
-          "lost": 0,
-          "kills": 19,
-          "deaths": 8,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 24,
-          "gamemode": "pvp_casual",
-          "won": 2,
-          "lost": 3,
-          "kills": 23,
-          "deaths": 17,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 23,
-          "gamemode": "pvp_event",
-          "won": 0,
-          "lost": 0,
-          "kills": 0,
-          "deaths": 1,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 21,
-          "gamemode": "pvp_casual",
-          "won": 2,
-          "lost": 0,
-          "kills": 14,
-          "deaths": 10,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 20,
-          "gamemode": "pvp_casual",
-          "won": 12,
-          "lost": 8,
-          "kills": 130,
-          "deaths": 93,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 20,
-          "gamemode": "pvp_event",
-          "won": 2,
+          "won": 1,
           "lost": 1,
           "kills": 12,
-          "deaths": 13,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 19,
-          "gamemode": "pvp_casual",
-          "won": 52,
-          "lost": 59,
-          "kills": 459,
-          "deaths": 509,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 19,
-          "gamemode": "pvp_event",
-          "won": 4,
-          "lost": 5,
-          "kills": 85,
-          "deaths": 104,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 18,
-          "gamemode": "pvp_casual",
-          "won": 9,
-          "lost": 9,
-          "kills": 62,
-          "deaths": 80,
+          "deaths": 5,
           "rankPoints": null,
           "maxRankPoints": null
         }
       ],
-      "mmrHistory": [],
+      "mmrHistory": [
+        {
+          "ts": "2025-12-09T17:49:02.955Z",
+          "value": 1048,
+          "rank": "Copper 5"
+        },
+        {
+          "ts": "2025-12-03T16:45:23.513Z",
+          "value": 1018,
+          "rank": "Copper 5"
+        },
+        {
+          "ts": "2025-12-03T16:01:35.169Z",
+          "value": 1039,
+          "rank": "Copper 5"
+        },
+        {
+          "ts": "2025-12-02T23:57:55.142Z",
+          "value": 1060,
+          "rank": "Copper 5"
+        },
+        {
+          "ts": "2025-12-02T23:23:05.570Z",
+          "value": 1031,
+          "rank": "Copper 5"
+        }
+      ],
       "rank": {
-        "name": null,
-        "color": null,
-        "img": null,
-        "points": 1076,
-        "season": 35
+        "name": "Copper 5",
+        "img": "https://r6.arenyze.com/assets/img/r6_ranks_img/copper-5.webp",
+        "points": 1048,
+        "season": 40
       },
       "seasons": [
         43,
         40,
         39,
         35,
-        32,
-        30,
-        29,
-        28,
-        27,
-        26,
-        25,
-        24,
-        23,
-        22,
-        21,
-        20,
-        19,
-        18
+        32
       ],
       "ops": {
         "all|all": [
@@ -14696,19 +14995,6 @@
             "d": 9
           },
           {
-            "op": "IQ",
-            "side": "Attacker",
-            "rp": 9,
-            "wp": 33.33,
-            "kd": 0.29,
-            "hs": 100,
-            "hsc": 2,
-            "w": 3,
-            "l": 6,
-            "k": 2,
-            "d": 7
-          },
-          {
             "op": "Ace",
             "side": "Attacker",
             "rp": 9,
@@ -14718,6 +15004,19 @@
             "hsc": 0,
             "w": 4,
             "l": 5,
+            "k": 2,
+            "d": 7
+          },
+          {
+            "op": "IQ",
+            "side": "Attacker",
+            "rp": 9,
+            "wp": 33.33,
+            "kd": 0.29,
+            "hs": 100,
+            "hsc": 2,
+            "w": 3,
+            "l": 6,
             "k": 2,
             "d": 7
           },
@@ -14735,19 +15034,6 @@
             "d": 3
           },
           {
-            "op": "Kaid",
-            "side": "Defender",
-            "rp": 6,
-            "wp": 33.33,
-            "kd": 0.4,
-            "hs": 100,
-            "hsc": 2,
-            "w": 2,
-            "l": 4,
-            "k": 2,
-            "d": 5
-          },
-          {
             "op": "Lesion",
             "side": "Defender",
             "rp": 6,
@@ -14761,30 +15047,30 @@
             "d": 1
           },
           {
-            "op": "Valkyrie",
+            "op": "Kaid",
             "side": "Defender",
-            "rp": 5,
-            "wp": 80,
-            "kd": 1,
-            "hs": 100,
-            "hsc": 3,
-            "w": 4,
-            "l": 1,
-            "k": 3,
-            "d": 3
-          },
-          {
-            "op": "Osa",
-            "side": "Attacker",
-            "rp": 5,
-            "wp": 80,
-            "kd": 0.67,
+            "rp": 6,
+            "wp": 33.33,
+            "kd": 0.4,
             "hs": 100,
             "hsc": 2,
-            "w": 4,
-            "l": 1,
+            "w": 2,
+            "l": 4,
             "k": 2,
-            "d": 3
+            "d": 5
+          },
+          {
+            "op": "Ying",
+            "side": "Attacker",
+            "rp": 5,
+            "wp": 40,
+            "kd": 1.75,
+            "hs": 71.43,
+            "hsc": 5,
+            "w": 2,
+            "l": 3,
+            "k": 7,
+            "d": 4
           },
           {
             "op": "Thatcher",
@@ -14800,29 +15086,16 @@
             "d": 4
           },
           {
-            "op": "Jackal",
-            "side": "Attacker",
+            "op": "Melusi",
+            "side": "Defender",
             "rp": 5,
-            "wp": 20,
-            "kd": 0.75,
-            "hs": 66.67,
+            "wp": 80,
+            "kd": 0.5,
+            "hs": 100,
             "hsc": 2,
-            "w": 1,
-            "l": 4,
-            "k": 3,
-            "d": 4
-          },
-          {
-            "op": "Ying",
-            "side": "Attacker",
-            "rp": 5,
-            "wp": 40,
-            "kd": 1.75,
-            "hs": 71.43,
-            "hsc": 5,
-            "w": 2,
-            "l": 3,
-            "k": 7,
+            "w": 4,
+            "l": 1,
+            "k": 2,
             "d": 4
           },
           {
@@ -14839,17 +15112,43 @@
             "d": 2
           },
           {
-            "op": "Melusi",
-            "side": "Defender",
+            "op": "Osa",
+            "side": "Attacker",
             "rp": 5,
             "wp": 80,
-            "kd": 0.5,
+            "kd": 0.67,
             "hs": 100,
             "hsc": 2,
             "w": 4,
             "l": 1,
             "k": 2,
+            "d": 3
+          },
+          {
+            "op": "Jackal",
+            "side": "Attacker",
+            "rp": 5,
+            "wp": 20,
+            "kd": 0.75,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 1,
+            "l": 4,
+            "k": 3,
             "d": 4
+          },
+          {
+            "op": "Valkyrie",
+            "side": "Defender",
+            "rp": 5,
+            "wp": 80,
+            "kd": 1,
+            "hs": 100,
+            "hsc": 3,
+            "w": 4,
+            "l": 1,
+            "k": 3,
+            "d": 3
           },
           {
             "op": "Twitch",
@@ -14865,19 +15164,6 @@
             "d": 4
           },
           {
-            "op": "Mute",
-            "side": "Defender",
-            "rp": 4,
-            "wp": 25,
-            "kd": 0.33,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 3,
-            "k": 1,
-            "d": 3
-          },
-          {
             "op": "Zero",
             "side": "Attacker",
             "rp": 4,
@@ -14891,17 +15177,17 @@
             "d": 2
           },
           {
-            "op": "Kali",
-            "side": "Attacker",
-            "rp": 3,
-            "wp": 66.67,
-            "kd": 2,
-            "hs": 100,
-            "hsc": 2,
-            "w": 2,
-            "l": 1,
-            "k": 2,
-            "d": 1
+            "op": "Mute",
+            "side": "Defender",
+            "rp": 4,
+            "wp": 25,
+            "kd": 0.33,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 3,
+            "k": 1,
+            "d": 3
           },
           {
             "op": "Wamai",
@@ -14930,17 +15216,17 @@
             "d": 2
           },
           {
-            "op": "Hibana",
+            "op": "Kali",
             "side": "Attacker",
-            "rp": 2,
-            "wp": 50,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
+            "rp": 3,
+            "wp": 66.67,
+            "kd": 2,
+            "hs": 100,
+            "hsc": 2,
+            "w": 2,
             "l": 1,
-            "k": 0,
-            "d": 2
+            "k": 2,
+            "d": 1
           },
           {
             "op": "Mozzie",
@@ -14956,47 +15242,21 @@
             "d": 1
           },
           {
-            "op": "Montagne",
+            "op": "Hibana",
             "side": "Attacker",
-            "rp": 1,
-            "wp": 100,
+            "rp": 2,
+            "wp": 50,
             "kd": 0,
             "hs": 0,
             "hsc": 0,
             "w": 1,
-            "l": 0,
+            "l": 1,
             "k": 0,
-            "d": 1
+            "d": 2
           },
           {
-            "op": "Tachanka",
+            "op": "Kapkan",
             "side": "Defender",
-            "rp": 1,
-            "wp": 100,
-            "kd": 2,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 0,
-            "k": 2,
-            "d": 0
-          },
-          {
-            "op": "Blitz",
-            "side": "Attacker",
-            "rp": 1,
-            "wp": 100,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 0,
-            "k": 0,
-            "d": 1
-          },
-          {
-            "op": "Amaru",
-            "side": "Attacker",
             "rp": 1,
             "wp": 0,
             "kd": 0,
@@ -15021,21 +15281,8 @@
             "d": 1
           },
           {
-            "op": "Mira",
-            "side": "Defender",
-            "rp": 1,
-            "wp": 100,
-            "kd": 1,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 0,
-            "k": 1,
-            "d": 0
-          },
-          {
-            "op": "Clash",
-            "side": "Defender",
+            "op": "Montagne",
+            "side": "Attacker",
             "rp": 1,
             "wp": 100,
             "kd": 0,
@@ -15047,7 +15294,20 @@
             "d": 1
           },
           {
-            "op": "Kapkan",
+            "op": "Pulse",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 3,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 3,
+            "d": 0
+          },
+          {
+            "op": "Sentry",
             "side": "Defender",
             "rp": 1,
             "wp": 0,
@@ -15060,7 +15320,20 @@
             "d": 1
           },
           {
-            "op": "Finka",
+            "op": "Tachanka",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 2,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 2,
+            "d": 0
+          },
+          {
+            "op": "Amaru",
             "side": "Attacker",
             "rp": 1,
             "wp": 0,
@@ -15073,7 +15346,20 @@
             "d": 1
           },
           {
-            "op": "Sentry",
+            "op": "Blitz",
+            "side": "Attacker",
+            "rp": 1,
+            "wp": 100,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Castle",
             "side": "Defender",
             "rp": 1,
             "wp": 0,
@@ -15099,20 +15385,20 @@
             "d": 1
           },
           {
-            "op": "Pulse",
+            "op": "Clash",
             "side": "Defender",
             "rp": 1,
             "wp": 100,
-            "kd": 3,
+            "kd": 0,
             "hs": 0,
             "hsc": 0,
             "w": 1,
             "l": 0,
-            "k": 3,
-            "d": 0
+            "k": 0,
+            "d": 1
           },
           {
-            "op": "Gridlock",
+            "op": "Finka",
             "side": "Attacker",
             "rp": 1,
             "wp": 0,
@@ -15125,8 +15411,21 @@
             "d": 1
           },
           {
-            "op": "Castle",
+            "op": "Mira",
             "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 1,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 1,
+            "d": 0
+          },
+          {
+            "op": "Gridlock",
+            "side": "Attacker",
             "rp": 1,
             "wp": 0,
             "kd": 0,
@@ -16325,7 +16624,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-05T14:26:15.001Z"
+      "fetchedAt": "2026-12-06T14:24:21.152Z"
     },
     {
       "key": "pedro-tembra",
@@ -16521,15 +16820,15 @@
           {
             "op": "Thorn",
             "side": "Defender",
-            "rp": 56,
-            "wp": 51.79,
+            "rp": 57,
+            "wp": 52.63,
             "kd": 0.31,
             "hs": 33.33,
             "hsc": 5,
-            "w": 29,
+            "w": 30,
             "l": 27,
             "k": 15,
-            "d": 48
+            "d": 49
           },
           {
             "op": "Doc",
@@ -16558,6 +16857,19 @@
             "d": 32
           },
           {
+            "op": "Nomad",
+            "side": "Attacker",
+            "rp": 50,
+            "wp": 48,
+            "kd": 0.77,
+            "hs": 55.56,
+            "hsc": 15,
+            "w": 24,
+            "l": 26,
+            "k": 27,
+            "d": 35
+          },
+          {
             "op": "Gridlock",
             "side": "Attacker",
             "rp": 50,
@@ -16584,30 +16896,30 @@
             "d": 34
           },
           {
-            "op": "Nomad",
-            "side": "Attacker",
-            "rp": 41,
-            "wp": 48.78,
-            "kd": 0.86,
-            "hs": 54.17,
-            "hsc": 13,
-            "w": 20,
-            "l": 21,
-            "k": 24,
-            "d": 28
-          },
-          {
             "op": "Aruni",
             "side": "Defender",
-            "rp": 40,
-            "wp": 47.5,
-            "kd": 0.41,
+            "rp": 43,
+            "wp": 46.51,
+            "kd": 0.39,
             "hs": 58.33,
             "hsc": 7,
-            "w": 19,
-            "l": 21,
+            "w": 20,
+            "l": 23,
             "k": 12,
-            "d": 29
+            "d": 31
+          },
+          {
+            "op": "Solis",
+            "side": "Defender",
+            "rp": 36,
+            "wp": 58.33,
+            "kd": 0.84,
+            "hs": 47.62,
+            "hsc": 10,
+            "w": 21,
+            "l": 15,
+            "k": 21,
+            "d": 25
           },
           {
             "op": "Striker",
@@ -16623,56 +16935,30 @@
             "d": 17
           },
           {
-            "op": "Thatcher",
-            "side": "Attacker",
-            "rp": 34,
-            "wp": 47.06,
-            "kd": 0.71,
-            "hs": 52.94,
-            "hsc": 9,
-            "w": 16,
-            "l": 18,
-            "k": 17,
-            "d": 24
-          },
-          {
             "op": "Kapkan",
             "side": "Defender",
-            "rp": 34,
-            "wp": 70.59,
-            "kd": 1.27,
+            "rp": 35,
+            "wp": 68.57,
+            "kd": 1.22,
             "hs": 39.29,
             "hsc": 11,
             "w": 24,
-            "l": 10,
+            "l": 11,
             "k": 28,
-            "d": 22
+            "d": 23
           },
           {
             "op": "Dokkaebi",
             "side": "Attacker",
-            "rp": 34,
-            "wp": 38.24,
-            "kd": 0.5,
-            "hs": 57.14,
-            "hsc": 8,
-            "w": 13,
+            "rp": 35,
+            "wp": 40,
+            "kd": 0.52,
+            "hs": 60,
+            "hsc": 9,
+            "w": 14,
             "l": 21,
-            "k": 14,
-            "d": 28
-          },
-          {
-            "op": "Solis",
-            "side": "Defender",
-            "rp": 34,
-            "wp": 58.82,
-            "kd": 0.88,
-            "hs": 47.62,
-            "hsc": 10,
-            "w": 20,
-            "l": 14,
-            "k": 21,
-            "d": 24
+            "k": 15,
+            "d": 29
           },
           {
             "op": "Valkyrie",
@@ -16686,6 +16972,19 @@
             "l": 19,
             "k": 14,
             "d": 26
+          },
+          {
+            "op": "Thatcher",
+            "side": "Attacker",
+            "rp": 34,
+            "wp": 47.06,
+            "kd": 0.71,
+            "hs": 52.94,
+            "hsc": 9,
+            "w": 16,
+            "l": 18,
+            "k": 17,
+            "d": 24
           },
           {
             "op": "Kaid",
@@ -16703,15 +17002,15 @@
           {
             "op": "Azami ",
             "side": "Defender",
-            "rp": 27,
-            "wp": 48.15,
-            "kd": 0.94,
-            "hs": 58.82,
+            "rp": 29,
+            "wp": 48.28,
+            "kd": 0.9,
+            "hs": 55.56,
             "hsc": 10,
-            "w": 13,
-            "l": 14,
-            "k": 17,
-            "d": 18
+            "w": 14,
+            "l": 15,
+            "k": 18,
+            "d": 20
           },
           {
             "op": "Lion",
@@ -16766,27 +17065,14 @@
             "d": 20
           },
           {
-            "op": "Deimos",
-            "side": "Attacker",
-            "rp": 17,
-            "wp": 52.94,
-            "kd": 0.57,
-            "hs": 25,
-            "hsc": 2,
-            "w": 9,
-            "l": 8,
-            "k": 8,
-            "d": 14
-          },
-          {
             "op": "Smoke",
             "side": "Defender",
-            "rp": 17,
-            "wp": 76.47,
+            "rp": 18,
+            "wp": 77.78,
             "kd": 0.78,
             "hs": 0,
             "hsc": 0,
-            "w": 13,
+            "w": 14,
             "l": 4,
             "k": 7,
             "d": 9
@@ -16805,16 +17091,29 @@
             "d": 11
           },
           {
-            "op": "Grim",
+            "op": "Deimos",
+            "side": "Attacker",
+            "rp": 17,
+            "wp": 52.94,
+            "kd": 0.57,
+            "hs": 25,
+            "hsc": 2,
+            "w": 9,
+            "l": 8,
+            "k": 8,
+            "d": 14
+          },
+          {
+            "op": "IQ",
             "side": "Attacker",
             "rp": 16,
-            "wp": 18.75,
-            "kd": 0.38,
-            "hs": 80,
-            "hsc": 4,
-            "w": 3,
-            "l": 13,
-            "k": 5,
+            "wp": 37.5,
+            "kd": 0.23,
+            "hs": 100,
+            "hsc": 3,
+            "w": 6,
+            "l": 10,
+            "k": 3,
             "d": 13
           },
           {
@@ -16831,17 +17130,30 @@
             "d": 13
           },
           {
-            "op": "Skopós",
+            "op": "Grim",
+            "side": "Attacker",
+            "rp": 16,
+            "wp": 18.75,
+            "kd": 0.38,
+            "hs": 80,
+            "hsc": 4,
+            "w": 3,
+            "l": 13,
+            "k": 5,
+            "d": 13
+          },
+          {
+            "op": "Wamai",
             "side": "Defender",
             "rp": 15,
-            "wp": 60,
-            "kd": 0.45,
-            "hs": 40,
-            "hsc": 2,
-            "w": 9,
-            "l": 6,
-            "k": 5,
-            "d": 11
+            "wp": 40,
+            "kd": 0.67,
+            "hs": 50,
+            "hsc": 4,
+            "w": 6,
+            "l": 9,
+            "k": 8,
+            "d": 12
           },
           {
             "op": "Lesion",
@@ -16857,6 +17169,19 @@
             "d": 12
           },
           {
+            "op": "Skopós",
+            "side": "Defender",
+            "rp": 15,
+            "wp": 60,
+            "kd": 0.45,
+            "hs": 40,
+            "hsc": 2,
+            "w": 9,
+            "l": 6,
+            "k": 5,
+            "d": 11
+          },
+          {
             "op": "Thunderbird",
             "side": "Defender",
             "rp": 14,
@@ -16870,29 +17195,16 @@
             "d": 11
           },
           {
-            "op": "IQ",
+            "op": "Thermite",
             "side": "Attacker",
-            "rp": 14,
-            "wp": 42.86,
-            "kd": 0.18,
-            "hs": 100,
-            "hsc": 2,
-            "w": 6,
-            "l": 8,
-            "k": 2,
-            "d": 11
-          },
-          {
-            "op": "Wamai",
-            "side": "Defender",
-            "rp": 14,
-            "wp": 42.86,
-            "kd": 0.73,
+            "rp": 13,
+            "wp": 38.46,
+            "kd": 0.36,
             "hs": 50,
-            "hsc": 4,
-            "w": 6,
+            "hsc": 2,
+            "w": 5,
             "l": 8,
-            "k": 8,
+            "k": 4,
             "d": 11
           },
           {
@@ -16907,19 +17219,6 @@
             "l": 7,
             "k": 5,
             "d": 10
-          },
-          {
-            "op": "Thermite",
-            "side": "Attacker",
-            "rp": 13,
-            "wp": 38.46,
-            "kd": 0.36,
-            "hs": 50,
-            "hsc": 2,
-            "w": 5,
-            "l": 8,
-            "k": 4,
-            "d": 11
           },
           {
             "op": "Maestro",
@@ -16987,19 +17286,6 @@
             "d": 8
           },
           {
-            "op": "Sledge",
-            "side": "Attacker",
-            "rp": 10,
-            "wp": 50,
-            "kd": 0.13,
-            "hs": 100,
-            "hsc": 1,
-            "w": 5,
-            "l": 5,
-            "k": 1,
-            "d": 8
-          },
-          {
             "op": "Melusi",
             "side": "Defender",
             "rp": 10,
@@ -17010,6 +17296,19 @@
             "w": 4,
             "l": 6,
             "k": 3,
+            "d": 8
+          },
+          {
+            "op": "Sledge",
+            "side": "Attacker",
+            "rp": 10,
+            "wp": 50,
+            "kd": 0.13,
+            "hs": 100,
+            "hsc": 1,
+            "w": 5,
+            "l": 5,
+            "k": 1,
             "d": 8
           },
           {
@@ -17026,6 +17325,19 @@
             "d": 7
           },
           {
+            "op": "Brava",
+            "side": "Attacker",
+            "rp": 7,
+            "wp": 42.86,
+            "kd": 0.4,
+            "hs": 50,
+            "hsc": 1,
+            "w": 3,
+            "l": 4,
+            "k": 2,
+            "d": 5
+          },
+          {
             "op": "Maverick",
             "side": "Attacker",
             "rp": 7,
@@ -17037,32 +17349,6 @@
             "l": 4,
             "k": 7,
             "d": 6
-          },
-          {
-            "op": "Brava",
-            "side": "Attacker",
-            "rp": 6,
-            "wp": 50,
-            "kd": 0.5,
-            "hs": 50,
-            "hsc": 1,
-            "w": 3,
-            "l": 3,
-            "k": 2,
-            "d": 4
-          },
-          {
-            "op": "Echo",
-            "side": "Defender",
-            "rp": 6,
-            "wp": 83.33,
-            "kd": 1.5,
-            "hs": 0,
-            "hsc": 0,
-            "w": 5,
-            "l": 1,
-            "k": 3,
-            "d": 2
           },
           {
             "op": "Ash",
@@ -17078,6 +17364,32 @@
             "d": 6
           },
           {
+            "op": "Echo",
+            "side": "Defender",
+            "rp": 6,
+            "wp": 83.33,
+            "kd": 1.5,
+            "hs": 0,
+            "hsc": 0,
+            "w": 5,
+            "l": 1,
+            "k": 3,
+            "d": 2
+          },
+          {
+            "op": "Iana",
+            "side": "Attacker",
+            "rp": 6,
+            "wp": 66.67,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 4,
+            "l": 2,
+            "k": 0,
+            "d": 5
+          },
+          {
             "op": "Fuze",
             "side": "Attacker",
             "rp": 5,
@@ -17089,19 +17401,6 @@
             "l": 1,
             "k": 3,
             "d": 2
-          },
-          {
-            "op": "Iana",
-            "side": "Attacker",
-            "rp": 5,
-            "wp": 60,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 3,
-            "l": 2,
-            "k": 0,
-            "d": 4
           },
           {
             "op": "Ram",
@@ -17130,19 +17429,6 @@
             "d": 3
           },
           {
-            "op": "Blitz",
-            "side": "Attacker",
-            "rp": 3,
-            "wp": 66.67,
-            "kd": 0.5,
-            "hs": 100,
-            "hsc": 1,
-            "w": 2,
-            "l": 1,
-            "k": 1,
-            "d": 2
-          },
-          {
             "op": "Twitch",
             "side": "Attacker",
             "rp": 3,
@@ -17154,19 +17440,6 @@
             "l": 1,
             "k": 3,
             "d": 1
-          },
-          {
-            "op": "Blackbeard",
-            "side": "Attacker",
-            "rp": 3,
-            "wp": 33.33,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 2,
-            "k": 0,
-            "d": 3
           },
           {
             "op": "Caveira",
@@ -17182,6 +17455,32 @@
             "d": 3
           },
           {
+            "op": "Blackbeard",
+            "side": "Attacker",
+            "rp": 3,
+            "wp": 33.33,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 2,
+            "k": 0,
+            "d": 3
+          },
+          {
+            "op": "Blitz",
+            "side": "Attacker",
+            "rp": 3,
+            "wp": 66.67,
+            "kd": 0.5,
+            "hs": 100,
+            "hsc": 1,
+            "w": 2,
+            "l": 1,
+            "k": 1,
+            "d": 2
+          },
+          {
             "op": "Frost",
             "side": "Defender",
             "rp": 2,
@@ -17192,6 +17491,32 @@
             "w": 0,
             "l": 2,
             "k": 1,
+            "d": 2
+          },
+          {
+            "op": "Zero",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Montagne",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 1,
+            "k": 0,
             "d": 2
           },
           {
@@ -17234,19 +17559,6 @@
             "d": 2
           },
           {
-            "op": "Montagne",
-            "side": "Attacker",
-            "rp": 2,
-            "wp": 50,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 1,
-            "k": 0,
-            "d": 2
-          },
-          {
             "op": "Hibana",
             "side": "Attacker",
             "rp": 1,
@@ -17271,19 +17583,6 @@
             "l": 1,
             "k": 0,
             "d": 1
-          },
-          {
-            "op": "Zero",
-            "side": "Attacker",
-            "rp": 1,
-            "wp": 100,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 0,
-            "k": 0,
-            "d": 0
           },
           {
             "op": "Solid Snake",
@@ -19301,7 +19600,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-05T14:27:22.180Z"
+      "fetchedAt": "2026-12-06T14:24:24.303Z"
     },
     {
       "key": "jp-korte",
@@ -19326,120 +19625,10 @@
           "type": "overview",
           "season": null,
           "gamemode": null,
-          "won": 153,
-          "lost": 183,
-          "kills": 1221,
-          "deaths": 1612,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "gamemode",
-          "season": null,
-          "gamemode": "pvp_ranked",
-          "won": 50,
-          "lost": 61,
-          "kills": 292,
-          "deaths": 483,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "gamemode",
-          "season": null,
-          "gamemode": "pvp_warmup",
-          "won": 4,
-          "lost": 24,
-          "kills": 274,
-          "deaths": 399,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "gamemode",
-          "season": null,
-          "gamemode": "pvp_event",
-          "won": 2,
-          "lost": 1,
-          "kills": 9,
-          "deaths": 7,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "gamemode",
-          "season": null,
-          "gamemode": "pvp_quickplay",
-          "won": 97,
-          "lost": 95,
-          "kills": 645,
-          "deaths": 711,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "gamemode",
-          "season": null,
-          "gamemode": "pvp_r6cup",
-          "won": 0,
-          "lost": 2,
-          "kills": 1,
-          "deaths": 12,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 43,
-          "gamemode": "pvp_event",
-          "won": 2,
-          "lost": 1,
-          "kills": 9,
-          "deaths": 7,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 43,
-          "gamemode": "pvp_casual",
-          "won": 16,
-          "lost": 20,
-          "kills": 95,
-          "deaths": 109,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 43,
-          "gamemode": "pvp_warmup",
-          "won": 4,
-          "lost": 24,
-          "kills": 274,
-          "deaths": 399,
-          "rankPoints": null,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 43,
-          "gamemode": "pvp_standard",
-          "won": 64,
-          "lost": 51,
-          "kills": 396,
-          "deaths": 457,
-          "rankPoints": 0,
-          "maxRankPoints": null
-        },
-        {
-          "type": "season",
-          "season": 43,
-          "gamemode": "pvp_r6cup",
-          "won": 0,
-          "lost": 2,
-          "kills": 1,
-          "deaths": 12,
+          "won": null,
+          "lost": null,
+          "kills": null,
+          "deaths": null,
           "rankPoints": null,
           "maxRankPoints": null
         },
@@ -19467,12 +19656,45 @@
         },
         {
           "type": "season",
-          "season": 38,
+          "season": 43,
+          "gamemode": "pvp_standard",
+          "won": 64,
+          "lost": 51,
+          "kills": 396,
+          "deaths": 457,
+          "rankPoints": null,
+          "maxRankPoints": null
+        },
+        {
+          "type": "season",
+          "season": 43,
+          "gamemode": "pvp_siege_cup",
+          "won": 0,
+          "lost": 2,
+          "kills": 1,
+          "deaths": 12,
+          "rankPoints": null,
+          "maxRankPoints": null
+        },
+        {
+          "type": "season",
+          "season": 43,
           "gamemode": "pvp_casual",
-          "won": 1,
-          "lost": 5,
-          "kills": 9,
-          "deaths": 18,
+          "won": 16,
+          "lost": 19,
+          "kills": 95,
+          "deaths": 109,
+          "rankPoints": null,
+          "maxRankPoints": null
+        },
+        {
+          "type": "season",
+          "season": 44,
+          "gamemode": "pvp_standard",
+          "won": 7,
+          "lost": 2,
+          "kills": 39,
+          "deaths": 33,
           "rankPoints": null,
           "maxRankPoints": null
         }
@@ -19486,9 +19708,9 @@
         "season": 43
       },
       "seasons": [
+        44,
         43,
-        42,
-        38
+        42
       ],
       "ops": {
         "all|all": [
@@ -19508,67 +19730,67 @@
           {
             "op": "Thatcher",
             "side": "Attacker",
-            "rp": 135,
-            "wp": 44.44,
-            "kd": 0.7,
-            "hs": 46.48,
-            "hsc": 33,
-            "w": 60,
+            "rp": 136,
+            "wp": 44.85,
+            "kd": 0.72,
+            "hs": 46.58,
+            "hsc": 34,
+            "w": 61,
             "l": 75,
-            "k": 71,
+            "k": 73,
             "d": 102
           },
           {
             "op": "Kaid",
             "side": "Defender",
-            "rp": 110,
-            "wp": 46.36,
-            "kd": 0.79,
-            "hs": 38.33,
-            "hsc": 23,
-            "w": 51,
+            "rp": 111,
+            "wp": 46.85,
+            "kd": 0.83,
+            "hs": 39.68,
+            "hsc": 25,
+            "w": 52,
             "l": 59,
-            "k": 60,
+            "k": 63,
             "d": 76
           },
           {
             "op": "Bandit",
             "side": "Defender",
-            "rp": 100,
-            "wp": 49,
-            "kd": 0.87,
-            "hs": 44.83,
-            "hsc": 26,
-            "w": 49,
-            "l": 51,
-            "k": 58,
-            "d": 67
+            "rp": 108,
+            "wp": 49.07,
+            "kd": 0.9,
+            "hs": 43.08,
+            "hsc": 28,
+            "w": 53,
+            "l": 55,
+            "k": 65,
+            "d": 72
           },
           {
             "op": "Ash",
             "side": "Attacker",
-            "rp": 89,
-            "wp": 52.81,
+            "rp": 92,
+            "wp": 52.17,
             "kd": 1.04,
-            "hs": 47.37,
-            "hsc": 27,
-            "w": 47,
-            "l": 42,
-            "k": 57,
-            "d": 55
+            "hs": 49.15,
+            "hsc": 29,
+            "w": 48,
+            "l": 44,
+            "k": 59,
+            "d": 57
           },
           {
             "op": "Twitch",
             "side": "Attacker",
-            "rp": 87,
-            "wp": 47.13,
-            "kd": 0.66,
+            "rp": 88,
+            "wp": 46.59,
+            "kd": 0.65,
             "hs": 51.35,
             "hsc": 19,
             "w": 41,
-            "l": 46,
+            "l": 47,
             "k": 37,
-            "d": 56
+            "d": 57
           },
           {
             "op": "Lion",
@@ -19582,6 +19804,19 @@
             "l": 39,
             "k": 52,
             "d": 52
+          },
+          {
+            "op": "Kali",
+            "side": "Attacker",
+            "rp": 69,
+            "wp": 53.62,
+            "kd": 1.35,
+            "hs": 32.76,
+            "hsc": 19,
+            "w": 37,
+            "l": 32,
+            "k": 58,
+            "d": 43
           },
           {
             "op": "Lesion",
@@ -19623,30 +19858,17 @@
             "d": 41
           },
           {
-            "op": "Kali",
-            "side": "Attacker",
-            "rp": 60,
-            "wp": 48.33,
-            "kd": 1.42,
-            "hs": 33.33,
-            "hsc": 17,
-            "w": 29,
-            "l": 31,
-            "k": 51,
-            "d": 36
-          },
-          {
             "op": "Thorn",
             "side": "Defender",
-            "rp": 57,
-            "wp": 54.39,
-            "kd": 0.97,
-            "hs": 13.51,
-            "hsc": 5,
-            "w": 31,
-            "l": 26,
-            "k": 37,
-            "d": 38
+            "rp": 61,
+            "wp": 55.74,
+            "kd": 1.08,
+            "hs": 16.28,
+            "hsc": 7,
+            "w": 34,
+            "l": 27,
+            "k": 43,
+            "d": 40
           },
           {
             "op": "Goyo",
@@ -19675,30 +19897,30 @@
             "d": 33
           },
           {
-            "op": "Fuze",
-            "side": "Attacker",
-            "rp": 46,
-            "wp": 34.78,
-            "kd": 0.58,
-            "hs": 36.84,
-            "hsc": 7,
-            "w": 16,
-            "l": 30,
-            "k": 19,
-            "d": 33
-          },
-          {
             "op": "Melusi",
             "side": "Defender",
-            "rp": 45,
-            "wp": 57.78,
-            "kd": 0.46,
+            "rp": 48,
+            "wp": 58.33,
+            "kd": 0.43,
             "hs": 50,
             "hsc": 8,
-            "w": 26,
-            "l": 19,
+            "w": 28,
+            "l": 20,
             "k": 16,
-            "d": 35
+            "d": 37
+          },
+          {
+            "op": "Fuze",
+            "side": "Attacker",
+            "rp": 47,
+            "wp": 36.17,
+            "kd": 0.56,
+            "hs": 36.84,
+            "hsc": 7,
+            "w": 17,
+            "l": 30,
+            "k": 19,
+            "d": 34
           },
           {
             "op": "Ying",
@@ -19753,6 +19975,19 @@
             "d": 16
           },
           {
+            "op": "Aruni",
+            "side": "Defender",
+            "rp": 26,
+            "wp": 65.38,
+            "kd": 1,
+            "hs": 37.5,
+            "hsc": 6,
+            "w": 17,
+            "l": 9,
+            "k": 16,
+            "d": 16
+          },
+          {
             "op": "Zofia",
             "side": "Attacker",
             "rp": 26,
@@ -19766,82 +20001,95 @@
             "d": 22
           },
           {
-            "op": "Aruni",
-            "side": "Defender",
-            "rp": 24,
-            "wp": 62.5,
-            "kd": 1,
-            "hs": 33.33,
-            "hsc": 5,
-            "w": 15,
-            "l": 9,
-            "k": 15,
-            "d": 15
-          },
-          {
             "op": "Frost",
             "side": "Defender",
-            "rp": 24,
-            "wp": 54.17,
-            "kd": 0.83,
+            "rp": 25,
+            "wp": 52,
+            "kd": 0.79,
             "hs": 33.33,
             "hsc": 5,
             "w": 13,
-            "l": 11,
-            "k": 15,
-            "d": 18
-          },
-          {
-            "op": "Finka",
-            "side": "Attacker",
-            "rp": 21,
-            "wp": 42.86,
-            "kd": 1.15,
-            "hs": 60,
-            "hsc": 9,
-            "w": 9,
             "l": 12,
             "k": 15,
-            "d": 13
+            "d": 19
           },
           {
             "op": "Mira",
             "side": "Defender",
-            "rp": 19,
-            "wp": 42.11,
+            "rp": 22,
+            "wp": 40.91,
             "kd": 0.71,
+            "hs": 58.33,
+            "hsc": 7,
+            "w": 9,
+            "l": 13,
+            "k": 12,
+            "d": 17
+          },
+          {
+            "op": "Finka",
+            "side": "Attacker",
+            "rp": 22,
+            "wp": 40.91,
+            "kd": 1.07,
             "hs": 60,
-            "hsc": 6,
-            "w": 8,
-            "l": 11,
-            "k": 10,
+            "hsc": 9,
+            "w": 9,
+            "l": 13,
+            "k": 15,
             "d": 14
           },
           {
             "op": "Valkyrie",
             "side": "Defender",
-            "rp": 17,
-            "wp": 41.18,
-            "kd": 0.29,
+            "rp": 18,
+            "wp": 44.44,
+            "kd": 0.27,
             "hs": 75,
             "hsc": 3,
-            "w": 7,
+            "w": 8,
             "l": 10,
             "k": 4,
-            "d": 14
+            "d": 15
+          },
+          {
+            "op": "Zero",
+            "side": "Attacker",
+            "rp": 17,
+            "wp": 35.29,
+            "kd": 0.75,
+            "hs": 22.22,
+            "hsc": 2,
+            "w": 6,
+            "l": 11,
+            "k": 9,
+            "d": 12
           },
           {
             "op": "Tubarão",
             "side": "Defender",
-            "rp": 16,
-            "wp": 50,
-            "kd": 0.55,
+            "rp": 17,
+            "wp": 52.94,
+            "kd": 0.73,
             "hs": 50,
-            "hsc": 3,
-            "w": 8,
+            "hsc": 4,
+            "w": 9,
             "l": 8,
-            "k": 6,
+            "k": 8,
             "d": 11
+          },
+          {
+            "op": "Striker",
+            "side": "Attacker",
+            "rp": 16,
+            "wp": 37.5,
+            "kd": 0.25,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 6,
+            "l": 10,
+            "k": 3,
+            "d": 12
           },
           {
             "op": "Tachanka",
@@ -19857,29 +20105,16 @@
             "d": 8
           },
           {
-            "op": "Striker",
+            "op": "Ace",
             "side": "Attacker",
             "rp": 14,
             "wp": 35.71,
-            "kd": 0.2,
-            "hs": 50,
+            "kd": 0.09,
+            "hs": 100,
             "hsc": 1,
             "w": 5,
             "l": 9,
-            "k": 2,
-            "d": 10
-          },
-          {
-            "op": "Zero",
-            "side": "Attacker",
-            "rp": 14,
-            "wp": 28.57,
-            "kd": 0.73,
-            "hs": 25,
-            "hsc": 2,
-            "w": 4,
-            "l": 10,
-            "k": 8,
+            "k": 1,
             "d": 11
           },
           {
@@ -19896,17 +20131,17 @@
             "d": 10
           },
           {
-            "op": "Ace",
+            "op": "Ram",
             "side": "Attacker",
             "rp": 13,
-            "wp": 30.77,
-            "kd": 0.09,
-            "hs": 100,
-            "hsc": 1,
-            "w": 4,
-            "l": 9,
-            "k": 1,
-            "d": 11
+            "wp": 53.85,
+            "kd": 0.5,
+            "hs": 40,
+            "hsc": 2,
+            "w": 7,
+            "l": 6,
+            "k": 5,
+            "d": 10
           },
           {
             "op": "Sentry",
@@ -19945,19 +20180,6 @@
             "w": 3,
             "l": 7,
             "k": 8,
-            "d": 8
-          },
-          {
-            "op": "Ram",
-            "side": "Attacker",
-            "rp": 9,
-            "wp": 44.44,
-            "kd": 0.13,
-            "hs": 100,
-            "hsc": 1,
-            "w": 4,
-            "l": 5,
-            "k": 1,
             "d": 8
           },
           {
@@ -20078,6 +20300,19 @@
             "d": 4
           },
           {
+            "op": "Wamai",
+            "side": "Defender",
+            "rp": 4,
+            "wp": 25,
+            "kd": 1,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 3,
+            "k": 3,
+            "d": 3
+          },
+          {
             "op": "Jäger",
             "side": "Defender",
             "rp": 4,
@@ -20087,19 +20322,6 @@
             "hsc": 0,
             "w": 2,
             "l": 2,
-            "k": 1,
-            "d": 3
-          },
-          {
-            "op": "Castle",
-            "side": "Defender",
-            "rp": 3,
-            "wp": 0,
-            "kd": 0.33,
-            "hs": 0,
-            "hsc": 0,
-            "w": 0,
-            "l": 3,
             "k": 1,
             "d": 3
           },
@@ -20130,6 +20352,19 @@
             "d": 3
           },
           {
+            "op": "Castle",
+            "side": "Defender",
+            "rp": 3,
+            "wp": 0,
+            "kd": 0.33,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 3,
+            "k": 1,
+            "d": 3
+          },
+          {
             "op": "Glaz",
             "side": "Attacker",
             "rp": 3,
@@ -20141,32 +20376,6 @@
             "l": 1,
             "k": 3,
             "d": 1
-          },
-          {
-            "op": "Wamai",
-            "side": "Defender",
-            "rp": 3,
-            "wp": 33.33,
-            "kd": 1,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 2,
-            "k": 2,
-            "d": 2
-          },
-          {
-            "op": "Blackbeard",
-            "side": "Attacker",
-            "rp": 2,
-            "wp": 0,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 0,
-            "l": 2,
-            "k": 0,
-            "d": 2
           },
           {
             "op": "Nomad",
@@ -20182,8 +20391,21 @@
             "d": 1
           },
           {
-            "op": "Deimos",
+            "op": "Blackbeard",
             "side": "Attacker",
+            "rp": 2,
+            "wp": 0,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 2,
+            "k": 0,
+            "d": 2
+          },
+          {
+            "op": "Doc",
+            "side": "Defender",
             "rp": 1,
             "wp": 100,
             "kd": 0,
@@ -20191,19 +20413,6 @@
             "hsc": 0,
             "w": 1,
             "l": 0,
-            "k": 0,
-            "d": 0
-          },
-          {
-            "op": "Oryx",
-            "side": "Defender",
-            "rp": 1,
-            "wp": 0,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 0,
-            "l": 1,
             "k": 0,
             "d": 1
           },
@@ -20221,8 +20430,8 @@
             "d": 1
           },
           {
-            "op": "Doc",
-            "side": "Defender",
+            "op": "Deimos",
+            "side": "Attacker",
             "rp": 1,
             "wp": 100,
             "kd": 0,
@@ -20231,7 +20440,7 @@
             "w": 1,
             "l": 0,
             "k": 0,
-            "d": 1
+            "d": 0
           },
           {
             "op": "Jackal",
@@ -20245,6 +20454,307 @@
             "l": 1,
             "k": 0,
             "d": 1
+          },
+          {
+            "op": "Oryx",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          }
+        ],
+        "unranked|44": [
+          {
+            "op": "Bandit",
+            "side": "Defender",
+            "rp": 11,
+            "wp": 63.64,
+            "kd": 1.29,
+            "hs": 33.33,
+            "hsc": 3,
+            "w": 7,
+            "l": 4,
+            "k": 9,
+            "d": 7
+          },
+          {
+            "op": "Kali",
+            "side": "Attacker",
+            "rp": 10,
+            "wp": 80,
+            "kd": 1,
+            "hs": 37.5,
+            "hsc": 3,
+            "w": 8,
+            "l": 2,
+            "k": 8,
+            "d": 8
+          },
+          {
+            "op": "Ram",
+            "side": "Attacker",
+            "rp": 5,
+            "wp": 80,
+            "kd": 2,
+            "hs": 25,
+            "hsc": 1,
+            "w": 4,
+            "l": 1,
+            "k": 4,
+            "d": 2
+          },
+          {
+            "op": "Zero",
+            "side": "Attacker",
+            "rp": 4,
+            "wp": 50,
+            "kd": 0.5,
+            "hs": 0,
+            "hsc": 0,
+            "w": 2,
+            "l": 2,
+            "k": 1,
+            "d": 2
+          },
+          {
+            "op": "Melusi",
+            "side": "Defender",
+            "rp": 4,
+            "wp": 75,
+            "kd": 0.5,
+            "hs": 0,
+            "hsc": 0,
+            "w": 3,
+            "l": 1,
+            "k": 1,
+            "d": 2
+          },
+          {
+            "op": "Thorn",
+            "side": "Defender",
+            "rp": 4,
+            "wp": 75,
+            "kd": 3,
+            "hs": 33.33,
+            "hsc": 2,
+            "w": 3,
+            "l": 1,
+            "k": 6,
+            "d": 2
+          },
+          {
+            "op": "Thatcher",
+            "side": "Attacker",
+            "rp": 3,
+            "wp": 66.67,
+            "kd": 2,
+            "hs": 25,
+            "hsc": 1,
+            "w": 2,
+            "l": 1,
+            "k": 4,
+            "d": 2
+          },
+          {
+            "op": "Mira",
+            "side": "Defender",
+            "rp": 3,
+            "wp": 33.33,
+            "kd": 0.67,
+            "hs": 50,
+            "hsc": 1,
+            "w": 1,
+            "l": 2,
+            "k": 2,
+            "d": 3
+          },
+          {
+            "op": "Ash",
+            "side": "Attacker",
+            "rp": 3,
+            "wp": 33.33,
+            "kd": 1,
+            "hs": 100,
+            "hsc": 2,
+            "w": 1,
+            "l": 2,
+            "k": 2,
+            "d": 2
+          },
+          {
+            "op": "Striker",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 0.5,
+            "hs": 100,
+            "hsc": 1,
+            "w": 1,
+            "l": 1,
+            "k": 1,
+            "d": 2
+          },
+          {
+            "op": "Aruni",
+            "side": "Defender",
+            "rp": 2,
+            "wp": 100,
+            "kd": 1,
+            "hs": 100,
+            "hsc": 1,
+            "w": 2,
+            "l": 0,
+            "k": 1,
+            "d": 1
+          },
+          {
+            "op": "Finka",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 2,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 1,
+            "k": 2,
+            "d": 1
+          },
+          {
+            "op": "Fuze",
+            "side": "Attacker",
+            "rp": 2,
+            "wp": 50,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 1,
+            "k": 0,
+            "d": 2
+          },
+          {
+            "op": "Mute",
+            "side": "Defender",
+            "rp": 2,
+            "wp": 50,
+            "kd": 1,
+            "hs": 50,
+            "hsc": 1,
+            "w": 1,
+            "l": 1,
+            "k": 2,
+            "d": 2
+          },
+          {
+            "op": "Denari",
+            "side": "Defender",
+            "rp": 2,
+            "wp": 100,
+            "kd": 2,
+            "hs": 100,
+            "hsc": 2,
+            "w": 2,
+            "l": 0,
+            "k": 2,
+            "d": 1
+          },
+          {
+            "op": "Kaid",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 3,
+            "hs": 66.67,
+            "hsc": 2,
+            "w": 1,
+            "l": 0,
+            "k": 3,
+            "d": 0
+          },
+          {
+            "op": "Frost",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Valkyrie",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Ace",
+            "side": "Attacker",
+            "rp": 1,
+            "wp": 100,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 1,
+            "l": 0,
+            "k": 0,
+            "d": 0
+          },
+          {
+            "op": "Twitch",
+            "side": "Attacker",
+            "rp": 1,
+            "wp": 0,
+            "kd": 0,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 0,
+            "d": 1
+          },
+          {
+            "op": "Wamai",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 0,
+            "kd": 1,
+            "hs": 0,
+            "hsc": 0,
+            "w": 0,
+            "l": 1,
+            "k": 1,
+            "d": 1
+          },
+          {
+            "op": "Tubarão",
+            "side": "Defender",
+            "rp": 1,
+            "wp": 100,
+            "kd": 2,
+            "hs": 50,
+            "hsc": 1,
+            "w": 1,
+            "l": 0,
+            "k": 2,
+            "d": 0
           }
         ],
         "ranked|43": [
@@ -22375,115 +22885,9 @@
             "k": 3,
             "d": 1
           }
-        ],
-        "quickmatch|38": [
-          {
-            "op": "Valkyrie",
-            "side": "Defender",
-            "rp": 7,
-            "wp": 42.86,
-            "kd": 0.33,
-            "hs": 100,
-            "hsc": 2,
-            "w": 3,
-            "l": 4,
-            "k": 2,
-            "d": 6
-          },
-          {
-            "op": "Dokkaebi",
-            "side": "Attacker",
-            "rp": 6,
-            "wp": 16.67,
-            "kd": 0.6,
-            "hs": 100,
-            "hsc": 3,
-            "w": 1,
-            "l": 5,
-            "k": 3,
-            "d": 5
-          },
-          {
-            "op": "Bandit",
-            "side": "Defender",
-            "rp": 4,
-            "wp": 50,
-            "kd": 2,
-            "hs": 50,
-            "hsc": 2,
-            "w": 2,
-            "l": 2,
-            "k": 4,
-            "d": 2
-          },
-          {
-            "op": "Buck",
-            "side": "Attacker",
-            "rp": 3,
-            "wp": 33.33,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 2,
-            "k": 0,
-            "d": 1
-          },
-          {
-            "op": "Zofia",
-            "side": "Attacker",
-            "rp": 2,
-            "wp": 50,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 1,
-            "k": 0,
-            "d": 1
-          },
-          {
-            "op": "Blackbeard",
-            "side": "Attacker",
-            "rp": 1,
-            "wp": 0,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 0,
-            "l": 1,
-            "k": 0,
-            "d": 1
-          },
-          {
-            "op": "Caveira",
-            "side": "Defender",
-            "rp": 1,
-            "wp": 0,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 0,
-            "l": 1,
-            "k": 0,
-            "d": 1
-          },
-          {
-            "op": "Thermite",
-            "side": "Attacker",
-            "rp": 1,
-            "wp": 100,
-            "kd": 0,
-            "hs": 0,
-            "hsc": 0,
-            "w": 1,
-            "l": 0,
-            "k": 0,
-            "d": 1
-          }
         ]
       },
-      "fetchedAt": "2026-12-05T14:27:26.826Z"
+      "fetchedAt": "2026-12-06T14:24:32.415Z"
     }
   ]
 }
