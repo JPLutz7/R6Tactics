@@ -1,16 +1,10 @@
 {
-  "updated": "2026-12-13T14:24:01.751Z",
+  "updated": "2026-12-14T14:23:27.323Z",
   "source": "arenyze.com (r6 v2)",
   "keyExpires": null,
-  "keyStatus": "ok",
-  "quota": {
-    "plan": "free",
-    "limit": 3000,
-    "used": 479,
-    "checked": "2026-12-13T14:24:01.751Z",
-    "via": "me/usage"
-  },
-  "syncError": null,
+  "keyStatus": "invalid",
+  "quota": null,
+  "syncError": "API Key expired. Please create a new one.",
   "players": [
     {
       "key": "joao",
@@ -5111,9 +5105,9 @@
         ]
       },
       "stale": true,
-      "staleReason": "Player not found",
+      "staleReason": "API Key expired. Please create a new one.",
       "fetchFailed": true,
-      "lastStatus": 404,
+      "lastStatus": 401,
       "fetchedAt": "2026-11-13T20:57:27.694Z"
     },
     {
@@ -9251,7 +9245,11 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-13T14:23:24.111Z"
+      "fetchedAt": "2026-12-13T14:23:24.111Z",
+      "stale": true,
+      "staleReason": "API Key expired. Please create a new one.",
+      "fetchFailed": true,
+      "lastStatus": 401
     },
     {
       "key": "snell",
@@ -14143,7 +14141,11 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-13T14:23:26.739Z"
+      "fetchedAt": "2026-12-13T14:23:26.739Z",
+      "stale": true,
+      "staleReason": "API Key expired. Please create a new one.",
+      "fetchFailed": true,
+      "lastStatus": 401
     },
     {
       "key": "dennis",
@@ -16032,7 +16034,11 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-13T14:23:30.323Z"
+      "fetchedAt": "2026-12-13T14:23:30.323Z",
+      "stale": true,
+      "staleReason": "API Key expired. Please create a new one.",
+      "fetchFailed": true,
+      "lastStatus": 401
     },
     {
       "key": "pedro-tembra",
@@ -19267,7 +19273,11 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-13T14:23:33.616Z"
+      "fetchedAt": "2026-12-13T14:23:33.616Z",
+      "stale": true,
+      "staleReason": "API Key expired. Please create a new one.",
+      "fetchFailed": true,
+      "lastStatus": 401
     },
     {
       "key": "jp-korte",
@@ -22840,7 +22850,11 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-13T14:23:36.370Z"
+      "fetchedAt": "2026-12-13T14:23:36.370Z",
+      "stale": true,
+      "staleReason": "API Key expired. Please create a new one.",
+      "fetchFailed": true,
+      "lastStatus": 401
     }
   ]
 }
